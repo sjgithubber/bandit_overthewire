@@ -1,0 +1,11 @@
+# Ignore all files in directories
+bandit12_dump/
+others/
+
+# Ignore all txt files
+*.txt
+# Ignore all .env files
+*.env
+#Ignore any log files
+*.log
+#
